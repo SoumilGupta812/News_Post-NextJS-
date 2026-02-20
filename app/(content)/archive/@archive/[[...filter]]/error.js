@@ -1,0 +1,10 @@
+"use client";
+
+export default function Error({ error }) {
+  return (
+    <div>
+      <h2>An error occurred!</h2>
+      <p>{error.message}</p>
+    </div>
+  );
+}
